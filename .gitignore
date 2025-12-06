@@ -1,0 +1,24 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Qiskit credentials
+.qiskit/
+
+# OS
+.DS_Store
+Thumbs.db
